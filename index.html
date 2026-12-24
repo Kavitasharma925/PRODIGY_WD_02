@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Stopwatch </title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<main class="watch">
+		<h1>Stopwatch</h1>
+		<p id="time" role="timer" aria-live="off">00:00.00</p>
+		<div class="actions">
+			<button id="toggle" type="button">Start</button>
+			<button id="lap" type="button" disabled>Lap</button>
+			<button id="reset" type="button" disabled>Reset</button>
+		</div>
+		<h2>Lap times</h2>
+		<ol id="laps" aria-label="Lap times"></ol>
+	</main>
+	<script src="script.js"></script>
+</body>
+</html>
